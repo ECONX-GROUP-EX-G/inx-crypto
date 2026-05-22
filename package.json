@@ -1,0 +1,34 @@
+{
+  "name": "inx-crypto",
+  "version": "1.0.0",
+  "description": "INX CLI — AES-256-GCM encryption with Incape + Inlock symbol encoding layers",
+  "keywords": ["encryption", "aes-gcm", "cli", "inx", "crypto"],
+  "license": "MIT",
+  "author": "ECONX GROUP",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ECONX-GROUP-EX-G/inx-crypto.git"
+  },
+  "homepage": "https://github.com/ECONX-GROUP-EX-G/inx-crypto#readme",
+  "bugs": {
+    "url": "https://github.com/ECONX-GROUP-EX-G/inx-crypto/issues"
+  },
+  "type": "commonjs",
+  "main": "lib/inx.js",
+  "bin": {
+    "inx": "bin/inx.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node test/roundtrip.test.js",
+    "inx": "node bin/inx.js"
+  }
+}
